@@ -1,0 +1,24 @@
+# Secretos y entorno local: nunca se suben
+.env
+.env.*
+!.env.example
+
+# Claves de cuentas de servicio de Google
+padel-arena-agents-*.json
+*-service-account*.json
+service-account*.json
+
+# Exports de agentes de Hyperagent (llevan numeros, ids de la hoja y sedes)
+agent-*.json
+*.hyperagent.json
+
+# Dependencias y compilados
+node_modules/
+dist/
+coverage/
+
+# Estado en ejecucion (tiene telefonos de jugadores)
+data/
+
+# Borradores derivados del export
+prompts/*.raw.md
